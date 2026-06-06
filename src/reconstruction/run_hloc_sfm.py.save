@@ -1,0 +1,104 @@
+from pathlib import Path
+import shutil
+from copy import deepcopy
+import argparse
+from hloc import extract_features, match_features, pairs_from_exhaustive, reconstruction
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
+images = PROJECT_ROOT / "workspace" / "test_house_001" / "images"
+outputs = PROJECT_ROOT / "workspace" / "test_house_001" / "hloc_outputs"
+sfm_dir = outputs / "sfm_superpoint_lightglue"
+pairs = outputs / "pairs-exhaustive.txt"
+
+feature_conf = deepcopy(extract_features.confs["superpoint_aachen"])
+feature_conf["model"]["max_keypoints"] = 8192
+feature_conf["preprocessing"]["resize_max"] = 2048
+feature_conf["output"] = "feats-superpoint-n8192-r2048"
+matcher_conf = match_features.confs["superpoint+lightglue"]
+
+def parse_args():
+    parser = argparse.ArgumentParser(description="Run HLOC SfM reconstruction.")
+
+    parser.add_argument(
+        "--image_dir",
+        type=Path,
+        required=True,
+        help="Path to folder containing input photos."
+    )
+
+    parser.add_argument(
+        "--output_dir",
+        type=Path,
+        default=None,
+        help="Optional output folder. Defaults to <image_dir>/../hloc_outputs."
+    )
+
+    return parser.parse_args()
+
+def main() -> None:
+    if not images.exists():
+        raise FileNotFoundError(f"Image folder not found: {images}")
+
+    image_files = [
+        p for p in images.iterdir()
+        if p.suffix.lower() in [".jpg", ".jpeg", ".png"]
+    ]
+
+    if len(image_files) < 2:
+        raise RuntimeError(f"Need at least 2 images. Found {len(image_files)}.")
+
+    print(f"Images: {images}")
+    print(f"Image count: {len(image_files)}")
+    print(f"Outputs: {outputs}")
+
+    outputs.mkdir(parents=True, exist_ok=True)
+
+    # Clean old hloc reconstruction output for a fresh run.
+    if sfm_dir.exists():
+        shutil.rmtree(sfm_dir)
+
+    print("\n[1/4] Extracting SuperPoint features...")
+    feature_path = extract_features.main(
+        feature_conf,
+        images,
+        outputs,
+        overwrite=True,
+    )
+
+    print("\n[2/4] Creating exhaustive image pairs...")
+    pairs_from_exhaustive.main(
+        pairs,
+        features=feature_path,
+    )
+
+    print("\n[3/4] Matching features with LightGlue...")
+    match_path = match_features.main(
+        matcher_conf,
+        pairs,
+        feature_path,
+        matches=outputs / "matches-superpoint-lightglue.h5",
+        overwrite=True,
+    )
+
+    print("\n[4/4] Running COLMAP/pycolmap reconstruction...")
+    model = reconstruction.main(
+        sfm_dir,
+        images,
+        pairs,
+        feature_path,
+        match_path,
+    )
+
+    if model is None:
+        raise RuntimeError("hloc reconstruction failed.")
+
+    print("\nDone.")
+    print(f"Sparse model written to: {sfm_dir}")
+    print("Expected files:")
+    print(f"  {sfm_dir / 'cameras.bin'}")
+    print(f"  {sfm_dir / 'images.bin'}")
+    print(f"  {sfm_dir / 'points3D.bin'}")
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,194 @@
+Log file created at: 2026/05/28 19:16:55
+Running on machine: DESKTOP-3AV4PDD
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+E20260528 19:16:55.042671 134034543276160 images.cc:55] IMG_0030.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:55.206594 134034543276160 images.cc:55] IMG_0031.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:55.364759 134034543276160 images.cc:55] IMG_0032.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:55.526933 134034543276160 images.cc:55] IMG_0033.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:55.689772 134034543276160 images.cc:55] IMG_0034.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:55.850357 134034543276160 images.cc:55] IMG_0035.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:56.006849 134034543276160 images.cc:55] IMG_0036.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:56.167824 134034543276160 images.cc:55] IMG_0037.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:55.530415 134034543276160 images.cc:55] IMG_0038.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:55.694402 134034543276160 images.cc:55] IMG_0039.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:55.868852 134034543276160 images.cc:55] IMG_0040.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:56.029263 134034543276160 images.cc:55] IMG_0041.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:56.191700 134034543276160 images.cc:55] IMG_0042.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:56.351930 134034543276160 images.cc:55] IMG_0043.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:56.510132 134034543276160 images.cc:55] IMG_0044.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:56.666008 134034543276160 images.cc:55] IMG_0045.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:56.827963 134034543276160 images.cc:55] IMG_0046.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:56.979488 134034543276160 images.cc:55] IMG_0047.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:57.130948 134034543276160 images.cc:55] IMG_0048.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:57.293187 134034543276160 images.cc:55] IMG_0049.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:57.442928 134034543276160 images.cc:55] IMG_0050.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:57.601736 134034543276160 images.cc:55] IMG_0051.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:57.753961 134034543276160 images.cc:55] IMG_0052.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:57.907588 134034543276160 images.cc:55] IMG_0053.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:58.060342 134034543276160 images.cc:55] IMG_0054.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:58.211287 134034543276160 images.cc:55] IMG_0055.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:58.366336 134034543276160 images.cc:55] IMG_0056.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:58.531815 134034543276160 images.cc:55] IMG_0057.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:58.695582 134034543276160 images.cc:55] IMG_0058.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:58.855927 134034543276160 images.cc:55] IMG_0059.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:59.015099 134034543276160 images.cc:55] IMG_0060.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:59.178000 134034543276160 images.cc:55] IMG_0062.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:59.341691 134034543276160 images.cc:55] IMG_0063.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:59.501456 134034543276160 images.cc:55] IMG_0064.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:59.651318 134034543276160 images.cc:55] IMG_0065.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:59.803506 134034543276160 images.cc:55] IMG_0066.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:16:59.954815 134034543276160 images.cc:55] IMG_0067.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:17:00.113116 134034543276160 images.cc:55] IMG_0068.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:17:00.271844 134034543276160 images.cc:55] IMG_0069.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:17:00.432242 134034543276160 images.cc:55] IMG_0070.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:17:00.591645 134034543276160 images.cc:55] IMG_0071.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:17:00.749724 134034543276160 images.cc:55] IMG_0072.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:17:00.908399 134034543276160 images.cc:55] IMG_0073.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+E20260528 19:17:01.068216 134034543276160 images.cc:55] IMG_0074.jpg:Zone.Identifier BITMAP_ERROR: Failed to read the image file format.
+I20260528 19:17:01.807796 134033203750592 feature_matching.cc:195] === Feature matching & geometric verification ===
+I20260528 19:17:01.808005 134033212143296 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.808078 134033195357888 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.808073 134033220536000 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.808152 134024954640064 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.808277 134024849733312 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.808475 134024841340608 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.808496 134024832947904 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.808553 134024824555200 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.808618 134024816162496 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.808722 134024807769792 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.808780 134024799377088 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.808844 134024387360448 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.808918 134024378967744 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.808991 134024370575040 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.809054 134024362182336 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.809150 134024353789632 sift.cc:1565] Creating SIFT CPU feature matcher
+I20260528 19:17:01.810184 134033203750592 pairing.cc:810] Importing image pairs...
+I20260528 19:17:01.810781 134033203750592 pairing.cc:843] Processing block [1/1]
+I20260528 19:17:05.804247 134033203750592 feature_matching.cc:217] in 3.993s
+I20260528 19:17:05.804275 134033203750592 timer.cc:90] Elapsed time: 0.067 [minutes]
+I20260528 19:17:05.821982 134034543276160 incremental_pipeline.cc:265] Loading database
+I20260528 19:17:05.822052 134034543276160 database_cache.cc:72] Loading rigs...
+I20260528 19:17:05.822078 134034543276160 database_cache.cc:82]  2 in 0.000s
+I20260528 19:17:05.822086 134034543276160 database_cache.cc:90] Loading cameras...
+I20260528 19:17:05.822097 134034543276160 database_cache.cc:108]  2 in 0.000s
+I20260528 19:17:05.822099 134034543276160 database_cache.cc:116] Loading frames...
+I20260528 19:17:05.822172 134034543276160 database_cache.cc:126]  44 in 0.000s
+I20260528 19:17:05.822175 134034543276160 database_cache.cc:134] Loading matches...
+I20260528 19:17:05.823028 134034543276160 database_cache.cc:139]  237 in 0.001s
+I20260528 19:17:05.823032 134034543276160 database_cache.cc:147] Loading images...
+I20260528 19:17:05.825913 134034543276160 database_cache.cc:241]  44 in 0.003s (connected 43, loaded 43)
+I20260528 19:17:05.825924 134034543276160 database_cache.cc:255] Loading pose priors...
+I20260528 19:17:05.825933 134034543276160 database_cache.cc:263]  0 in 0.000s
+I20260528 19:17:05.825936 134034543276160 database_cache.cc:271] Building correspondence graph...
+I20260528 19:17:05.837174 134034543276160 database_cache.cc:300]  in 0.011s (ignored 0)
+I20260528 19:17:05.837198 134034543276160 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20260528 19:17:05.838616 134034543276160 incremental_pipeline.cc:377] Finding good initial image pair
+I20260528 19:17:05.919755 134034543276160 incremental_pipeline.cc:401] Registering initial image pair #44 and #43
+I20260528 19:17:05.932249 134034543276160 incremental_pipeline.cc:419] Global bundle adjustment
+I20260528 19:17:06.208723 134034543276160 incremental_pipeline.cc:524] Registering image #42 (num_reg_frames=2)
+I20260528 19:17:06.208755 134034543276160 incremental_pipeline.cc:527] => Image sees 1520 / 4521 points
+I20260528 19:17:06.567200 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:06.773026 134034543276160 incremental_pipeline.cc:524] Registering image #1 (num_reg_frames=3)
+I20260528 19:17:06.773050 134034543276160 incremental_pipeline.cc:527] => Image sees 2036 / 3726 points
+I20260528 19:17:07.176669 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:07.385398 134034543276160 incremental_pipeline.cc:524] Registering image #3 (num_reg_frames=4)
+I20260528 19:17:07.385421 134034543276160 incremental_pipeline.cc:527] => Image sees 1988 / 3260 points
+I20260528 19:17:07.974122 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:08.199861 134034543276160 incremental_pipeline.cc:524] Registering image #2 (num_reg_frames=5)
+I20260528 19:17:08.199884 134034543276160 incremental_pipeline.cc:527] => Image sees 2123 / 3165 points
+I20260528 19:17:08.872369 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:09.117107 134034543276160 incremental_pipeline.cc:524] Registering image #41 (num_reg_frames=6)
+I20260528 19:17:09.117130 134034543276160 incremental_pipeline.cc:527] => Image sees 2406 / 4058 points
+I20260528 19:17:09.566306 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:09.994703 134034543276160 incremental_pipeline.cc:524] Registering image #4 (num_reg_frames=7)
+I20260528 19:17:09.994725 134034543276160 incremental_pipeline.cc:527] => Image sees 2014 / 3274 points
+I20260528 19:17:10.449844 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:10.882741 134034543276160 incremental_pipeline.cc:524] Registering image #5 (num_reg_frames=8)
+I20260528 19:17:10.882764 134034543276160 incremental_pipeline.cc:527] => Image sees 1755 / 3448 points
+I20260528 19:17:11.312887 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:11.826083 134034543276160 incremental_pipeline.cc:524] Registering image #40 (num_reg_frames=9)
+I20260528 19:17:11.826107 134034543276160 incremental_pipeline.cc:527] => Image sees 1038 / 2955 points
+I20260528 19:17:12.164721 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:12.494422 134034543276160 incremental_pipeline.cc:524] Registering image #39 (num_reg_frames=10)
+I20260528 19:17:12.494444 134034543276160 incremental_pipeline.cc:527] => Image sees 964 / 2791 points
+I20260528 19:17:12.770494 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:13.067519 134034543276160 incremental_pipeline.cc:524] Registering image #6 (num_reg_frames=11)
+I20260528 19:17:13.067548 134034543276160 incremental_pipeline.cc:527] => Image sees 1087 / 2438 points
+I20260528 19:17:13.534188 134034543276160 incremental_pipeline.cc:524] Registering image #38 (num_reg_frames=12)
+I20260528 19:17:13.534213 134034543276160 incremental_pipeline.cc:527] => Image sees 735 / 2132 points
+I20260528 19:17:13.800181 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:14.330653 134034543276160 incremental_pipeline.cc:524] Registering image #7 (num_reg_frames=13)
+I20260528 19:17:14.330675 134034543276160 incremental_pipeline.cc:527] => Image sees 688 / 2078 points
+I20260528 19:17:14.591477 134034543276160 incremental_pipeline.cc:524] Registering image #8 (num_reg_frames=14)
+I20260528 19:17:14.591500 134034543276160 incremental_pipeline.cc:527] => Image sees 804 / 2277 points
+I20260528 19:17:14.762997 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:15.321916 134034543276160 incremental_pipeline.cc:524] Registering image #9 (num_reg_frames=15)
+I20260528 19:17:15.321939 134034543276160 incremental_pipeline.cc:527] => Image sees 817 / 2141 points
+I20260528 19:17:15.635694 134034543276160 incremental_pipeline.cc:524] Registering image #37 (num_reg_frames=16)
+I20260528 19:17:15.635718 134034543276160 incremental_pipeline.cc:527] => Image sees 651 / 1904 points
+I20260528 19:17:15.887945 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:16.476827 134034543276160 incremental_pipeline.cc:524] Registering image #36 (num_reg_frames=17)
+I20260528 19:17:16.476851 134034543276160 incremental_pipeline.cc:527] => Image sees 679 / 2060 points
+I20260528 19:17:16.805157 134034543276160 incremental_pipeline.cc:524] Registering image #10 (num_reg_frames=18)
+I20260528 19:17:16.805190 134034543276160 incremental_pipeline.cc:527] => Image sees 455 / 1356 points
+I20260528 19:17:16.971297 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:17.901782 134034543276160 incremental_pipeline.cc:524] Registering image #12 (num_reg_frames=19)
+I20260528 19:17:17.901806 134034543276160 incremental_pipeline.cc:527] => Image sees 470 / 1190 points
+I20260528 19:17:18.174780 134034543276160 incremental_pipeline.cc:524] Registering image #13 (num_reg_frames=20)
+I20260528 19:17:18.174803 134034543276160 incremental_pipeline.cc:527] => Image sees 440 / 1476 points
+I20260528 19:17:18.311922 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:19.559662 134034543276160 incremental_pipeline.cc:524] Registering image #35 (num_reg_frames=21)
+I20260528 19:17:19.559685 134034543276160 incremental_pipeline.cc:527] => Image sees 411 / 1488 points
+I20260528 19:17:19.844268 134034543276160 incremental_pipeline.cc:524] Registering image #16 (num_reg_frames=22)
+I20260528 19:17:19.844292 134034543276160 incremental_pipeline.cc:527] => Image sees 359 / 1795 points
+I20260528 19:17:20.065834 134034543276160 incremental_pipeline.cc:524] Registering image #34 (num_reg_frames=23)
+I20260528 19:17:20.065857 134034543276160 incremental_pipeline.cc:527] => Image sees 319 / 1473 points
+I20260528 19:17:20.177342 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:21.688059 134034543276160 incremental_pipeline.cc:524] Registering image #33 (num_reg_frames=24)
+I20260528 19:17:21.688082 134034543276160 incremental_pipeline.cc:527] => Image sees 314 / 1390 points
+I20260528 19:17:21.904258 134034543276160 incremental_pipeline.cc:524] Registering image #14 (num_reg_frames=25)
+I20260528 19:17:21.904281 134034543276160 incremental_pipeline.cc:527] => Image sees 285 / 1439 points
+I20260528 19:17:22.124289 134034543276160 incremental_pipeline.cc:524] Registering image #15 (num_reg_frames=26)
+I20260528 19:17:22.124354 134034543276160 incremental_pipeline.cc:527] => Image sees 346 / 1403 points
+I20260528 19:17:22.214813 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:23.286666 134034543276160 incremental_pipeline.cc:524] Registering image #17 (num_reg_frames=27)
+I20260528 19:17:23.286689 134034543276160 incremental_pipeline.cc:527] => Image sees 373 / 1761 points
+I20260528 19:17:23.505780 134034543276160 incremental_pipeline.cc:524] Registering image #18 (num_reg_frames=28)
+I20260528 19:17:23.505804 134034543276160 incremental_pipeline.cc:527] => Image sees 497 / 1507 points
+I20260528 19:17:23.735279 134034543276160 incremental_pipeline.cc:524] Registering image #32 (num_reg_frames=29)
+I20260528 19:17:23.735305 134034543276160 incremental_pipeline.cc:527] => Image sees 299 / 786 points
+I20260528 19:17:23.814613 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:24.692619 134034543276160 incremental_pipeline.cc:524] Registering image #19 (num_reg_frames=30)
+I20260528 19:17:24.692643 134034543276160 incremental_pipeline.cc:527] => Image sees 231 / 1765 points
+I20260528 19:17:24.892247 134034543276160 incremental_pipeline.cc:524] Registering image #20 (num_reg_frames=31)
+I20260528 19:17:24.892271 134034543276160 incremental_pipeline.cc:527] => Image sees 211 / 2408 points
+I20260528 19:17:25.110214 134034543276160 incremental_pipeline.cc:524] Registering image #22 (num_reg_frames=32)
+I20260528 19:17:25.110282 134034543276160 incremental_pipeline.cc:527] => Image sees 303 / 2038 points
+I20260528 19:17:25.224455 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:26.538143 134034543276160 incremental_pipeline.cc:524] Registering image #21 (num_reg_frames=33)
+I20260528 19:17:26.538165 134034543276160 incremental_pipeline.cc:527] => Image sees 527 / 1217 points
+I20260528 19:17:26.757948 134034543276160 incremental_pipeline.cc:524] Registering image #23 (num_reg_frames=34)
+I20260528 19:17:26.757972 134034543276160 incremental_pipeline.cc:527] => Image sees 450 / 1550 points
+I20260528 19:17:26.976785 134034543276160 incremental_pipeline.cc:524] Registering image #24 (num_reg_frames=35)
+I20260528 19:17:26.976808 134034543276160 incremental_pipeline.cc:527] => Image sees 278 / 1558 points
+I20260528 19:17:27.189158 134034543276160 incremental_pipeline.cc:524] Registering image #25 (num_reg_frames=36)
+I20260528 19:17:27.189181 134034543276160 incremental_pipeline.cc:527] => Image sees 316 / 1576 points
+I20260528 19:17:27.282572 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:27.812119 134034543276160 incremental_pipeline.cc:524] Registering image #26 (num_reg_frames=37)
+I20260528 19:17:27.812142 134034543276160 incremental_pipeline.cc:527] => Image sees 315 / 1211 points
+I20260528 19:17:28.011075 134034543276160 incremental_pipeline.cc:524] Registering image #27 (num_reg_frames=38)
+I20260528 19:17:28.011097 134034543276160 incremental_pipeline.cc:527] => Image sees 244 / 1008 points
+I20260528 19:17:28.205474 134034543276160 incremental_pipeline.cc:524] Registering image #28 (num_reg_frames=39)
+I20260528 19:17:28.205497 134034543276160 incremental_pipeline.cc:527] => Image sees 85 / 2179 points
+I20260528 19:17:28.370966 134034543276160 incremental_pipeline.cc:524] Registering image #29 (num_reg_frames=40)
+I20260528 19:17:28.370990 134034543276160 incremental_pipeline.cc:527] => Image sees 152 / 2204 points
+I20260528 19:17:28.439168 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:31.094333 134034543276160 incremental_pipeline.cc:524] Registering image #30 (num_reg_frames=41)
+I20260528 19:17:31.094357 134034543276160 incremental_pipeline.cc:527] => Image sees 529 / 1085 points
+I20260528 19:17:31.283283 134034543276160 incremental_pipeline.cc:524] Registering image #31 (num_reg_frames=42)
+I20260528 19:17:31.283305 134034543276160 incremental_pipeline.cc:527] => Image sees 137 / 507 points
+I20260528 19:17:31.476042 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:33.014012 134034543276160 incremental_pipeline.cc:78] Retriangulation and Global bundle adjustment
+I20260528 19:17:33.488324 134034543276160 incremental_pipeline.cc:710] Keeping successful reconstruction
+I20260528 19:17:33.513157 134034543276160 timer.cc:90] Elapsed time: 0.461 [minutes]
